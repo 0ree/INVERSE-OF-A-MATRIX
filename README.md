@@ -21,7 +21,7 @@ r=np.linalg.inv(A)
 
 print(r)
 
-## Program:
+## Program: 
 <img width="1282" height="853" alt="image" src="https://github.com/user-attachments/assets/067f0485-252b-4571-abb2-aac4766fb4f3" />
 
 ## Output:
